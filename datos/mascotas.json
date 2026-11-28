@@ -1,0 +1,47 @@
+[
+  {
+    "id": 1,
+    "nombre": "Luna",
+    "especie": "perro",
+    "edad": 3,
+    "descripcion": "Muy cariñosa y tranquila. Se lleva bien con otros perros y con niños.",
+    "estado": "En adopción",
+    "imagen": "/img/mascota.svg"
+  },
+  {
+    "id": 2,
+    "nombre": "Milo",
+    "especie": "gato",
+    "edad": 2,
+    "descripcion": "Juguetón y curioso. Le encantan las cajas y las siestas al sol.",
+    "estado": "En adopción",
+    "imagen": "/img/mascota.svg"
+  },
+  {
+    "id": 3,
+    "nombre": "Coco",
+    "especie": "perro",
+    "edad": 5,
+    "descripcion": "Leal y obediente. Busca una familia con espacio para correr.",
+    "estado": "Reservada",
+    "imagen": "/img/mascota.svg"
+  },
+  {
+    "id": 4,
+    "nombre": "Nina",
+    "especie": "gato",
+    "edad": 1,
+    "descripcion": "Dulce y sociable. Se adapta rápido a departamentos pequeños.",
+    "estado": "En adopción",
+    "imagen": "/img/mascota.svg"
+  },
+  {
+    "id": 5,
+    "nombre": "Bruno",
+    "especie": "perro",
+    "edad": 4,
+    "descripcion": "Gran compañero de caminatas. Ya está adoptado, pero sigue en el catálogo como ejemplo.",
+    "estado": "Adoptada",
+    "imagen": "/img/mascota.svg"
+  }
+]

@@ -1,0 +1,23 @@
+<section class="cabecera-seccion">
+  <h1>Catálogo de mascotas</h1>
+  <p>Estos son los animales que esperan una familia.</p>
+  <a class="boton" href="/mascotas/nueva">Agregar una mascota</a>
+</section>
+
+<% if (mascotas.length === 0) { %>
+  <p class="vacio" role="status">Por ahora no hay mascotas cargadas. ¡Sé el primero en agregar una!</p>
+<% } else { %>
+  <div class="grilla">
+    <% mascotas.forEach(function (mascota) { %>
+      <article class="tarjeta">
+        <img src="<%= mascota.imagen %>" alt="Ilustración de <%= mascota.nombre %>">
+        <div class="tarjeta-cuerpo">
+          <h2><%= mascota.nombre %></h2>
+          <p class="datos"><%= mascota.especie %> · <%= mascota.edad %> años</p>
+          <p class="estado"><%= mascota.estado %></p>
+          <a href="/mascotas/<%= mascota.id %>">Ver detalle</a>
+        </div>
+      </article>
+    <% }); %>
+  </div>
+<% } %>

@@ -1,0 +1,49 @@
+<section class="cabecera-seccion">
+  <h1>Agregar una mascota</h1>
+  <p>Completá el formulario para sumar un registro temporal al catálogo.</p>
+</section>
+
+<% if (errores.length > 0) { %>
+  <div class="error" role="alert">
+    <p>Revisá los siguientes problemas:</p>
+    <ul>
+      <% errores.forEach(function (error) { %>
+        <li><%= error %></li>
+      <% }); %>
+    </ul>
+  </div>
+<% } %>
+
+<form action="/mascotas" method="post" class="formulario">
+  <div class="campo">
+    <label for="nombre">Nombre</label>
+    <input id="nombre" name="nombre" type="text" value="<%= valores.nombre %>">
+  </div>
+
+  <div class="campo">
+    <label for="especie">Especie</label>
+    <input id="especie" name="especie" type="text" value="<%= valores.especie %>">
+  </div>
+
+  <div class="campo">
+    <label for="edad">Edad</label>
+    <input id="edad" name="edad" type="number" min="0" value="<%= valores.edad %>">
+  </div>
+
+  <div class="campo">
+    <label for="estado">Estado</label>
+    <select id="estado" name="estado">
+      <option value="">Seleccioná un estado</option>
+      <% estados.forEach(function (estado) { %>
+        <option value="<%= estado %>" <%= valores.estado === estado ? "selected" : "" %>><%= estado %></option>
+      <% }); %>
+    </select>
+  </div>
+
+  <div class="campo campo-completo">
+    <label for="descripcion">Descripción</label>
+    <textarea id="descripcion" name="descripcion" rows="4"><%= valores.descripcion %></textarea>
+  </div>
+
+  <button class="boton" type="submit">Guardar mascota</button>
+</form>

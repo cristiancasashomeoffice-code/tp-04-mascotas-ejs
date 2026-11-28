@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" role="img" aria-label="Ilustración de una mascota">
+  <rect width="400" height="300" fill="#e7f3ed"/>
+  <ellipse cx="200" cy="265" rx="120" ry="18" fill="#c9ddd2"/>
+  <g fill="#2f6f57">
+    <circle cx="132" cy="95" r="30"/>
+    <circle cx="268" cy="95" r="30"/>
+    <circle cx="170" cy="72" r="28"/>
+    <circle cx="230" cy="72" r="28"/>
+  </g>
+  <circle cx="200" cy="145" r="72" fill="#3c8a6c"/>
+  <circle cx="176" cy="138" r="8" fill="#fff"/>
+  <circle cx="224" cy="138" r="8" fill="#fff"/>
+  <circle cx="176" cy="138" r="4" fill="#23302b"/>
+  <circle cx="224" cy="138" r="4" fill="#23302b"/>
+  <ellipse cx="200" cy="168" rx="12" ry="9" fill="#23302b"/>
+  <path d="M200 177 q-14 16 -26 4 M200 177 q14 16 26 4" fill="none" stroke="#23302b" stroke-width="4" stroke-linecap="round"/>
+  <path d="M150 205 q50 40 100 0" fill="#3c8a6c"/>
+</svg>
