@@ -13,7 +13,7 @@ nunca se modifica.
 ## Instalación
 
 ```bash
-git clone <URL_DEL_REPOSITORIO>
+git clone https://github.com/cristiancasashomeoffice-code/tp-04-mascotas-ejs.git
 cd tp-04-mascotas-ejs
 npm install
 ```
